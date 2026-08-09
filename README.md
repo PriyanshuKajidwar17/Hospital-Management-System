@@ -49,6 +49,63 @@ Hospital-Management-System
 |-- Hospital-Management-System.iml
 |-- README.md
 
+
+## Prerequisites
+
+Before running the project, make sure the following software is installed
+
+Java Development Kit JDK 8 or higher
+
+MySQL Server
+
+MySQL Workbench
+
+IntelliJ IDEA or Eclipse
+
+Git
+
+## Installation
+
+Clone the repository using Git.
+
+git clone https://github.com/your-username/Hospital-Management-System.git
+
+Open the project in IntelliJ IDEA or Eclipse.
+
+Configure the Java Development Kit.
+
+Install and configure MySQL Server.
+
+Create a database for the application.
+
+Import or execute the provided SQL database script.
+
+Update the database connection details in the Java configuration.
+
+Example database configuration
+
+String url = "jdbc:mysql://localhost:3306/hospital_management";
+String username = "root";
+String password = "your_password";
+
+Make sure the MySQL JDBC driver is available in the project.
+
+Build and run the application.
+
+Database Configuration
+
+Create the database using the following command.
+
+CREATE DATABASE hospital_management;
+
+Select the database.
+
+USE hospital_management;
+
+Create the required tables according to the SQL script provided with the project.
+
+Update the username and password according to your local MySQL configuration.
+
 ## How to Run
 
 Install Java JDK and MySQL.
